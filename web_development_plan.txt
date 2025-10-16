@@ -1,0 +1,52 @@
+HTML BASICS(WEEK 1)
+
+| Day | Topic                                | Practice                              |
+| --- | ------------------------------------ | ------------------------------------- |
+| 1   | What is HTML, structure of a webpage | Create a simple “Hello World” page    |
+| 2   | Headings, paragraphs, links, images  | Add your photo and links to your page |
+| 3   | Lists, tables, forms                 | Create a “Contact Form”               |
+| 4   | Divs, spans, semantic tags           | Create a Resume webpage               |
+| 5   | HTML media (video, audio, iframe)    | Add YouTube video and music player    |
+| 6   | Meta tags & best practices           | Add favicon and SEO tags              |
+| 7   | Mini Project: Portfolio Page         | Build and save `portfolio.html`       |
+
+
+CSS STYLING(WEEK 2)
+
+| Day | Topic                          | Practice                                |
+| --- | ------------------------------ | --------------------------------------- |
+| 8   | Inline, internal, external CSS | Style your HTML from Week 1             |
+| 9   | Colors, fonts, backgrounds     | Experiment with Google Fonts            |
+| 10  | Box model, margin, padding     | Create a card layout                    |
+| 11  | Flexbox                        | Align 3 boxes horizontally & vertically |
+| 12  | Grid layout                    | Make a photo gallery using grid         |
+| 13  | CSS hover effects, transitions | Add hover effect to buttons             |
+| 14  | Mini Project: Styled Portfolio | Style your portfolio with CSS           |
+
+
+JAVASCRIPT FUNDAMENTALS(WEEK 2)
+
+| Day | Topic                            | Practice                            |
+| --- | -------------------------------- | ----------------------------------- |
+| 15  | Variables, data types, operators | Write simple JS in browser console  |
+| 16  | Conditions & loops               | Print numbers 1–10, even/odd check  |
+| 17  | Functions & arrays               | Create a function that adds numbers |
+| 18  | Objects & events                 | Display your name on button click   |
+| 19  | DOM manipulation                 | Change text/color dynamically       |
+| 20  | Forms & validation               | Validate form before submitting     |
+| 21  | Mini Project: To-Do List         | Add, delete, mark completed items   |
+
+
+PROJECTS+HOSTING(WEEK 4)
+
+| Day | Topic                        | Practice                          |
+| --- | ---------------------------- | --------------------------------- |
+| 22  | Introduction to Git & GitHub | Create GitHub account             |
+| 23  | Push code to GitHub          | Upload your HTML, CSS, JS files   |
+| 24  | Hosting on GitHub Pages      | Make your site live 🌍            |
+| 25  | Mini Project 1: Calculator   | Build & host calculator           |
+| 26  | Mini Project 2: Portfolio    | Build final portfolio website     |
+| 27  | Debugging & improving code   | Fix responsiveness, links, styles |
+| 28  | Add contact form (Netlify)   | Try hosting form online           |
+| 29  | Explore frameworks overview  | Watch intro to React (optional)   |
+| 30  | Final Project Review 🎓      | Final polish & presentation       |
